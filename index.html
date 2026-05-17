@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DrivePay for Rentals | Faster, Safer Fleet Payments</title>
+  <meta name="description" content="DrivePay helps rental operators streamline booking-to-payout, automate renter deposits, and manage fleet transactions with fewer disputes." />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a33;
+      --text: #eaf0ff;
+      --muted: #aab7db;
+      --primary: #6ea8ff;
+      --accent: #73f5c1;
+      --danger: #ff9aa6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top right, #1d2c57, var(--bg) 45%);
+      line-height: 1.6;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 1.2rem; }
+
+    header { position: sticky; top: 0; backdrop-filter: blur(10px); background: rgba(11,16,32,0.75); border-bottom: 1px solid rgba(255,255,255,0.08); }
+
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 70px; }
+    .brand { font-weight: 800; letter-spacing: 0.2px; font-size: 1.1rem; }
+    .brand span { color: var(--accent); }
+
+    .btn {
+      display: inline-block; border: 0; border-radius: 999px;
+      padding: 0.75rem 1.15rem; font-weight: 650; text-decoration: none;
+      cursor: pointer; transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--primary)); color: #0a1020; box-shadow: 0 8px 25px rgba(115,245,193,0.25); }
+    .btn-secondary { border: 1px solid rgba(255,255,255,0.2); color: var(--text); }
+
+    .hero { padding: 5.5rem 0 4.25rem; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center; }
+    h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; margin: 0; }
+    .lead { color: var(--muted); max-width: 60ch; margin: 1.1rem 0 1.7rem; }
+    .hero-actions { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+    .metric-card {
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px; padding: 1.2rem;
+      display: grid; gap: .75rem;
+    }
+    .metric { display: flex; align-items: baseline; gap: .5rem; }
+    .metric strong { font-size: 1.7rem; color: var(--accent); }
+    .metric small { color: var(--muted); }
+
+    section { padding: 3.25rem 0; }
+    .section-title { font-size: 1.75rem; margin: 0 0 0.7rem; }
+    .section-sub { color: var(--muted); max-width: 75ch; margin: 0 0 1.8rem; }
+
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
+    .card {
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px; padding: 1rem;
+    }
+    .card h3 { margin: 0 0 .45rem; font-size: 1.02rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .96rem; }
+
+    .steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: .9rem; }
+    .step { background: var(--panel); border-radius: 12px; border: 1px solid rgba(255,255,255,.08); padding: .9rem; }
+    .step .num { display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: rgba(110,168,255,.15); color: var(--primary); font-weight: 700; align-items: center; justify-content: center; margin-bottom: .5rem; }
+
+    .pricing {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+    }
+    .price-box { background: var(--panel); border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 1rem 1.1rem; }
+    .price-box h3 { margin-top: 0; }
+    ul { padding-left: 1.1rem; margin-bottom: 0; }
+
+    .cta {
+      background: linear-gradient(140deg, rgba(115,245,193,.15), rgba(110,168,255,.12));
+      border: 1px solid rgba(255,255,255,.13); border-radius: 18px; padding: 1.3rem;
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+    }
+
+    footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .92rem; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .cards, .steps, .pricing { grid-template-columns: 1fr; }
+      header { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Drive<span>Pay</span></div>
+      <a href="#demo" class="btn btn-secondary">Book a Demo</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Rental payments, deposits, and fleet cashflow—finally in one workflow.</h1>
+          <p class="lead">
+            DrivePay is built for vehicle rental operators who need faster approvals, automated security deposits,
+            and clean reconciliation across every booking.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#demo">Start Pilot Program</a>
+            <a class="btn btn-secondary" href="#how">See How It Works</a>
+          </div>
+        </div>
+
+        <aside class="metric-card" aria-label="DrivePay rental outcomes">
+          <div class="metric"><strong>65%</strong><small>faster pickup check-in with saved renter profiles</small></div>
+          <div class="metric"><strong>40%</strong><small>fewer payment disputes via pre-authorized hold + evidence logs</small></div>
+          <div class="metric"><strong>T+1</strong><small>payout visibility for daily rental revenue</small></div>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Built for modern rental operations</h2>
+        <p class="section-sub">From peer-to-peer fleets to multi-location rental brands, DrivePay helps teams reduce manual payment work and improve renter trust.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Automated deposit handling</h3>
+            <p>Set hold rules by car class, rental duration, or driver risk profile. Capture and release deposits automatically.</p>
+          </article>
+          <article class="card">
+            <h3>Risk-aware checkout</h3>
+            <p>Collect ID, rental agreement acceptance, and payment authorization in one digital step before key handoff.</p>
+          </article>
+          <article class="card">
+            <h3>Damage & fee recovery</h3>
+            <p>Issue post-trip charges with timestamped trip evidence and itemized invoices to reduce chargeback exposure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <h2 class="section-title">How DrivePay powers each rental</h2>
+        <div class="steps">
+          <div class="step"><div class="num">1</div><strong>Book</strong><p>Renter chooses dates and vehicle. DrivePay pre-validates payment method instantly.</p></div>
+          <div class="step"><div class="num">2</div><strong>Pickup</strong><p>Deposit hold + agreement signature are completed in one guided flow.</p></div>
+          <div class="step"><div class="num">3</div><strong>Return</strong><p>Final mileage, fuel, and optional add-ons are reconciled into a single final bill.</p></div>
+          <div class="step"><div class="num">4</div><strong>Settle</strong><p>Deposits are released, revenue is categorized, and payouts are tracked from a single dashboard.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Flexible pricing for rental volume</h2>
+        <div class="pricing">
+          <div class="price-box">
+            <h3>Growth Fleet</h3>
+            <p><strong>$0 platform fee</strong> + transactional processing</p>
+            <ul>
+              <li>For operators up to 200 monthly rentals</li>
+              <li>Hosted checkout and deposit workflows</li>
+              <li>Email support</li>
+            </ul>
+          </div>
+          <div class="price-box">
+            <h3>Scale Fleet</h3>
+            <p><strong>Custom volume pricing</strong> + dedicated onboarding</p>
+            <ul>
+              <li>For high-volume and multi-location fleets</li>
+              <li>Advanced reporting and API integrations</li>
+              <li>Priority support + account manager</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2 style="margin:0 0 .4rem;">Launch a 14-day pilot for your rental fleet</h2>
+            <p style="margin:0;color:var(--muted);">Get migration support, KPI baseline tracking, and a tailored deposit policy setup.</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:sales@drivepay.example?subject=DrivePay%20Rental%20Pilot">Talk to Sales</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 DrivePay. Built for mobility, rentals, and fleet commerce.</div>
+  </footer>
+</body>
+</html>
